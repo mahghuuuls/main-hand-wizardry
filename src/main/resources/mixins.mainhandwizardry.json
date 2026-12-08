@@ -6,8 +6,13 @@
   "minVersion": "0.8.5",
   "compatibilityLevel": "JAVA_8",
   "mixins": [
-    "ItemWandMixin"
+    "ItemWandMixin",
+    "PacketControlInputMixin",
+    "PacketSpellQuickAccessMixin"
   ],
   "server": [],
-  "client": []
+  "client": [
+    "client.GuiSpellDisplayMixin",
+    "client.WizardryControlHandlerMixin"
+  ]
 }

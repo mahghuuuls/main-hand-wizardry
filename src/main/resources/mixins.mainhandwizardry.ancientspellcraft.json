@@ -1,0 +1,13 @@
+{
+  "package": "com.mahghuuuls.mainhandwizardry.mixin.compat.ancientspellcraft",
+  "required": false,
+  "refmap": "mixins.mainhandwizardry.refmap.json",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8.5",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "PacketSelectRadialItemSpellMixin"
+  ],
+  "server": [],
+  "client": []
+}
