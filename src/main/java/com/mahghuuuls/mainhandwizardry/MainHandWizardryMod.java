@@ -1,5 +1,7 @@
 package com.mahghuuuls.mainhandwizardry;
 
+import com.mahghuuuls.mainhandwizardry.event.WandInteractionHandler;
+import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 import org.apache.logging.log4j.LogManager;
@@ -18,6 +20,7 @@ public final class MainHandWizardryMod {
 
     @Mod.EventHandler
     public void onPreInit(FMLPreInitializationEvent event) {
+        MinecraftForge.EVENT_BUS.register(new WandInteractionHandler());
         LOGGER.debug("{} {} initialized", Tags.MOD_NAME, Tags.VERSION);
     }
 }

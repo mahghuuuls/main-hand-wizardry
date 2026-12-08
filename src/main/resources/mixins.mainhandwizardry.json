@@ -1,0 +1,13 @@
+{
+  "package": "com.mahghuuuls.mainhandwizardry.mixin",
+  "required": true,
+  "refmap": "mixins.mainhandwizardry.refmap.json",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8.5",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "ItemWandMixin"
+  ],
+  "server": [],
+  "client": []
+}
